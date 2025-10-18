@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KHRITVIC & AFFANDI — Official Channel</title>
+  <meta name="description" content="KHRITVIC@official & AFFANDI@official — gaming and funny shorts content creators." />
+  <style>
+    :root{--accent:#00e0ff;--bg:#0a0f1e;--card:#11182d;--muted:#a0aec0}
+    html,body{margin:0;height:100%;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;background:linear-gradient(180deg,#050912 0%,#0a0f1e 100%);color:#f1f5f9}
+    .container{max-width:960px;margin:auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{width:60px;height:60px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#4fff7a);display:flex;align-items:center;justify-content:center;font-weight:800;color:#0a0f1e}
+    h1{margin:0;font-size:1.2rem}
+    nav a{color:var(--muted);text-decoration:none;margin-left:12px;font-weight:600}
+    .card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.05);border-radius:14px;padding:18px;box-shadow:0 6px 16px rgba(0,0,0,0.5)}
+    .hero{text-align:center;margin-top:30px}
+    .hero h2{font-size:1.6rem;margin:0;color:#00e0ff}
+    .hero p{color:var(--muted)}
+    .video-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:20px}
+    @media(min-width:700px){.video-grid{grid-template-columns:1fr 1fr 1fr}}
+    .video-wrap{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px}
+    .video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+    footer{text-align:center;margin-top:30px;color:var(--muted);font-size:0.8rem}
+    .btn{display:inline-block;padding:10px 14px;background:linear-gradient(90deg,var(--accent),#4fff7a);color:#0a0f1e;border-radius:10px;text-decoration:none;font-weight:700;margin-top:14px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">K&A</div>
+        <div>
+          <h1>KHRITVIC@official & AFFANDI@official</h1>
+          <p style="margin:0;color:var(--muted)">Gaming • Funny Shorts • Good Vibes</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#shorts">Shorts</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="home" class="hero">
+      <h2>Welcome to Our Official Channel</h2>
+      <p>We create laughs, play games, and make chaos look cool. Watch our latest gaming moments and funny shorts below!</p>
+      <a class="btn" href="https://www.youtube.com/@KHRITVICofficial" target="_blank">Watch on YouTube</a>
+    </section>
+
+    <section id="shorts" style="margin-top:30px">
+      <div class="card">
+        <h2 style="text-align:center;color:#00e0ff">🎮 Featured Shorts</h2>
+        <div class="video-grid">
+          <div class="video-wrap">
+            <!-- Replace VIDEO_ID_1 with your actual YouTube short video ID -->
+            <iframe src="https://www.youtube.com/embed/UsFbOhmvQIM title="Funny Short 1" allowfullscreen></iframe>
+          </div>
+          <div class="video-wrap">
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID_2" title="Gaming Highlight" allowfullscreen></iframe>
+          </div>
+          <div class="video-wrap">
+            <iframe src="https://www.youtube.com/embed/VIDEO_ID_3" title="Funny Short 3" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:30px">
+      <div class="card">
+        <h2>About Us</h2>
+        <p><strong>KHRITVIC & AFFANDI</strong> are two Malaysian content creators bringing you the funniest and most unexpected gaming moments on the internet. From epic wins to chaotic fails, we make every second count.</p>
+        <p style="color:var(--muted)">We love games. We love humor. And we love creating content that makes people smile.</p>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:30px">
+      <div class="card">
+        <h2>Contact Us</h2>
+        <p>For collaborations, sponsorships, or fan messages — reach out below.</p>
+        <p>Email: <code>youremail@example.com</code></p>
+        <div style="text-align:center">
+          <a class="btn" href="mailto:youremail@example.com">Send Email</a>
+          <a class="btn" href="https://www.instagram.com/yourprofile" target="_blank">Instagram</a>
+          <a class="btn" href="https://www.tiktok.com/@yourprofile" target="_blank">TikTok</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© <span id="year"></span> KHRITVIC & AFFANDI — Gaming • Funny Shorts • Entertainment</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
